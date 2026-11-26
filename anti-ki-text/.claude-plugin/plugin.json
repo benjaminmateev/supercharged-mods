@@ -1,0 +1,7 @@
+{
+  "name": "anti-ki-text",
+  "version": "0.1.0",
+  "description": "Deutsche Texte, die nicht nach KI klingen: harte Regeln für kurze Posts und Mails (kurz) und für lange Texte (lang).",
+  "author": { "name": "Ben Mateev", "url": "https://supercharged.sh" },
+  "license": "MIT"
+}

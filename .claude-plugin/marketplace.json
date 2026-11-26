@@ -1,0 +1,16 @@
+{
+  "name": "supercharged",
+  "owner": {
+    "name": "Supercharged AI"
+  },
+  "plugins": [
+    {
+      "name": "context-band",
+      "source": "./context-band"
+    },
+    {
+      "name": "anti-ki-text",
+      "source": "./anti-ki-text"
+    }
+  ]
+}
