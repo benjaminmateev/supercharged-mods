@@ -1,0 +1,7 @@
+{
+  "name": "bookkeeping",
+  "version": "0.1.0",
+  "description": "Monthly bookkeeping prep for German small businesses: match receipts to card and bank statements and build an accountant-ready Monatsabschluss folder.",
+  "author": { "name": "Ben Mateev", "url": "https://supercharged.sh" },
+  "license": "MIT"
+}

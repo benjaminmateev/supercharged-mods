@@ -1,7 +1,8 @@
 {
   "name": "supercharged",
   "owner": {
-    "name": "Supercharged AI"
+    "name": "Ben Mateev",
+    "url": "https://supercharged.sh"
   },
   "plugins": [
     {
@@ -11,6 +12,18 @@
     {
       "name": "anti-ki-text",
       "source": "./anti-ki-text"
+    },
+    {
+      "name": "chief-of-staff",
+      "source": "./chief-of-staff"
+    },
+    {
+      "name": "learn",
+      "source": "./learn"
+    },
+    {
+      "name": "bookkeeping",
+      "source": "./bookkeeping"
     }
   ]
 }

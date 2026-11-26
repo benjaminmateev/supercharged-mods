@@ -1,0 +1,34 @@
+{
+  "name": "chief-of-staff",
+  "version": "0.1.0",
+  "description": "For a markdown notes folder (Obsidian or similar): logs every note Claude creates or changes to LOG.md, requires provenance frontmatter on new notes, and can show your standing reminders above the prompt.",
+  "author": { "name": "Ben Mateev", "url": "https://supercharged.sh" },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "logFile": {
+      "type": "string",
+      "title": "Log file",
+      "description": "Log file, relative to the notes folder.",
+      "default": "LOG.md"
+    },
+    "remindersFile": {
+      "type": "string",
+      "title": "Reminders file",
+      "description": "Markdown file whose '- ' lines are your standing reminders, relative to the notes folder.",
+      "default": "REMINDERS.md"
+    },
+    "band": {
+      "type": "boolean",
+      "title": "Reminder band",
+      "description": "Show reminders in a band above the prompt. Leave off if another mod (context-band) draws the band.",
+      "default": false
+    },
+    "requireProvenance": {
+      "type": "boolean",
+      "title": "Require provenance",
+      "description": "Refuse new .md notes without provenance: in the frontmatter.",
+      "default": true
+    }
+  }
+}

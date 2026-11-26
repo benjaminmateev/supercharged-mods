@@ -1,0 +1,7 @@
+{
+  "name": "learn",
+  "version": "0.1.0",
+  "description": "Turn YouTube videos and raw notes into knowledge you can learn, apply and teach: transcript, analysis and a three-layer digest note.",
+  "author": { "name": "Ben Mateev", "url": "https://supercharged.sh" },
+  "license": "MIT"
+}
